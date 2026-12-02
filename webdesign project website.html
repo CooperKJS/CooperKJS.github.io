@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap" rel="stylesheet">
     <style>
         @keyframes textdrop{
         0% {
@@ -32,9 +35,10 @@
             border-style: solid;
             border-width: 5px;
             border-color:rgb(255, 241, 225);
+            box-shadow: 0px 0px 7.5px black;
             }
         #racistdivbox {
-            width: 45vw;
+            width: 45vw; 
             height: 85vh;
         }
             .textanim {
@@ -70,26 +74,29 @@
                 height: 14vw;
             }
             #ikybisb {
+                z-index: 1;
                 display: flex;
+                background-color:rgba(4, 78, 4, 0.2);
                 border-style: normal;
-                border-color: black;
-                width: 95vw;
-                height: 90vh;
-                flex-direction: row;
+                border-color: blue;
+                width: 90vw;
+                height: 200vh;
+                flex-direction: column;
                 justify-content: space-around;
                 align-content: center;
                 position: absolute;
-                top: 50%;
+                top: 10%;
                 left: 50%;
-                transform: translate(-50%, -50%);
+                transform: translate(-50%, 0%);
             }
             #bar {
+                z-index: 10;
                 background-color: rgb(255, 241, 225);
-                width: 4vw;
-                height: 100vh;
-                position: absolute;
-                bottom: 0%;
-                right: 96%;
+                width: 100vw;
+                height: 10vh;
+                position: fixed;
+                bottom: 90%;
+                right: 0%;
             }
     </style>
     <meta charset="UTF-8">

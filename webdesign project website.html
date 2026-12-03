@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap');
+
         @keyframes textdrop{
         0% {
             position: relative;
@@ -15,26 +17,30 @@
         }
         }
         body {
-            background-image: url(file:///C:/Users/webdesign/Downloads/msslander.png);
+            background-image: url(https://raw.githubusercontent.com/CooperKJS/CooperKJS.github.io/eb3037c603446a53f8238591dd390d5a14780b2a/msslander.png);
             background-color: gray;
         }
         #centeredone {
+            order: -1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
             Width: 50vw;
             height: 90vh;
             background-color: rgba(4, 78, 4, 0.5);
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform:translate(-10%, -50%);
-            /*this centers the div in the middle of the veiwport y axis and moves it over to the right*/
             border-radius: 10px;
-            padding: 25px;
             font-size: 1.5rem;
             color: rgb(255, 241, 225);
             border-style: solid;
             border-width: 5px;
             border-color:rgb(255, 241, 225);
+            box-shadow: 0px 0px 7.5px black;
             }
+        #racistdivbox {
+            width: 45vw; 
+            height: 85vh;
+        }
             .textanim {
             animation-name: textdrop;
             animation-timing-function: cubic-bezier(1,1.69,.04,.62);
@@ -47,16 +53,15 @@
             width: 15vw;
             height: 90vh;
             justify-content: space-evenly;
+            align-items: center;
             align-content: center;
             background-color: rgba(4, 78, 4, 0.5);
-            position: absolute;
             color: rgb(255, 241, 225);
             border-style: solid;
             border-width: 5px;
             border-radius: 10px;
             border-color:rgb(255, 241, 225);
-            top: 1%;
-            left: 10%;
+            box-shadow: 0px 0px 7.5px black;
             }
             .racistimages {
                 width: 13vw;
@@ -69,22 +74,94 @@
                 width: 14vw;
                 height: 14vw;
             }
+            #ikybisb {
+                z-index: 1;
+                display: flex;
+                background-color:rgba(4, 78, 4, 0.2);
+                border-style: normal;
+                border-color: blue;
+                width: 90vw;
+                height: 200vh;
+                flex-direction: column;
+                justify-content: space-around;
+                align-content: space-around;
+                position: absolute;
+                top: 10%;
+                left: 50%;
+                transform: translate(-50%, 0%);
+            }
+            #bar {
+                padding: 10px;
+                z-index: 10;
+                background-color: rgb(255, 241, 225);
+                width: 100vw;
+                height: 10vh;
+                position: fixed;
+                bottom: 90%;
+                right: 0%;
+            }
+
+            #idfkd {
+                text-align: center;
+                color: rgba(150, 0, 0, 1);
+                font-size: 2rem;
+                letter-spacing: 0.5rem;
+                font-family: 'Manufacturing Consent', sans-serif;
+            }
+
+            #xboxlive {
+            text-align: center;
+            Width: 50vw;
+            height: 90vh;
+            background-color: rgba(4, 78, 4, 0.5);
+            border-radius: 10px;
+            font-size: 1.5rem;
+            color: rgb(255, 241, 225);
+            border-style: solid;
+            border-width: 5px;
+            border-color:rgb(255, 241, 225);
+            box-shadow: 0px 0px 7.5px black;
+            }
+
+            #ofmgbruhigottamakeanotheronepos {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            width: 90vw;
+            height: fit-content;
+            }
     </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MelissaReederHatePage</title>
 </head>
 <body>
-
-    <div id="reeds">
-        <div class="reeders"> <img class="racistimages" src="file:///C:/Users/webdesign/Downloads/VapeSlander.png"> </div>
-        <div class="reeders"> <img class="racistimages" src="file:///C:/Users/webdesign/Downloads/mineslander.png"> </div>
-        <div class="reeders"> <img class="racistimages" src="file:///C:/Users/webdesign/Downloads/slimereeder.png"> </div>
+    <div id="bar">
+        <p id="idfkd"> WELCOMB TO THE HATE PAGE!</p>
     </div>
-    <div id="centeredone">
-        <h1 class="textanim">Welcome!</h1>
-        <p class="textanim">This is the Ms. Reeder hate page. My goal is to spread slanderous images of Melissa Reeder across the internet. You can support my victorious and holy cause by sending me installations of $100-$10,000 over the course of your entire life (monthly or yearly). The proceeds of this will go to the construction of a nuclear fission bomb that will be flown directly to Melissa Reeder's home via fighter jet.
-        </p>
+    <div id="ikybisb">
+
+            <div id="centeredone">
+                <div id="racistdivbox">
+                    <h1 class="textanim">Welcome!</h1>
+                    <p class="textanim">This is the Ms. Reeder hate page. My goal is to spread slanderous images of Melissa Reeder across the internet. You can support my victorious and holy cause by sending me installations of $100-$10,000 over the course of your entire life (monthly or yearly). The proceeds of this will go to the construction of a nuclear fission bomb that will be flown directly to Melissa Reeder's home via fighter jet.
+                    </p>
+                </div>    
+            </div>
+
+        <div id="ofmgbruhigottamakeanotheronepos">
+
+        <div id="reeds">
+            <div> <img class="racistimages" src="https://raw.githubusercontent.com/CooperKJS/CooperKJS.github.io/refs/heads/main/VapeSlander.png"> </div>
+            <div> <img class="racistimages" src="https://raw.githubusercontent.com/CooperKJS/CooperKJS.github.io/refs/heads/main/mineslander.png"> </div>
+            <div> <img class="racistimages" src="https://raw.githubusercontent.com/CooperKJS/CooperKJS.github.io/refs/heads/main/slimereeder.png"> </div>
+        </div>
+
+            <div id="xboxlive">
+                <p>if you would like to support my victorious and holy cause, you can do so by visiting my <a href="https://example.com">secondary website</a>. Alternatively, here is <a href="https://www.youtube.com/watch?v=hDvNKG28_rU" target="_blank">Melissa Reeder's actual hub account</a>, with which you may commission from her up to one hour of content at a rate of $50 every minute.</p>
+            </div>
+        </div>
     </div>
 </body>
 </html>
